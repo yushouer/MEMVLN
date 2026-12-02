@@ -1,0 +1,9 @@
+# Third-party notices
+
+This repository is a derivative of [LightNav-0](https://github.com/lightorigins/LightNav-0) by the Light Origins Team, based on source commit `8181ee8810266b0080a14403f9fb09ac11ef275c` plus the frozen `feat/vln-safe-navigation` working tree. Its source remains under the original Apache License 2.0 terms in `LICENSE`; upstream authorship and copyright notices are preserved. The Qwen3-VL inference integration, RVQ decoder and visual Session originate from LightNav-0, not from a new model developed here. Cite the upstream project when using the model or code.
+
+This project adapts the MuJoCo integration with Grid A* path correction, grid safety monitoring, stale-result/STOP handling and rule-based task memory feedback. These changes build on the upstream implementation. No model weights, checkpoint RVQ bundle or training data are redistributed. Obtain the checkpoint separately from [LightOriginsHQ/LightNav-0](https://huggingface.co/LightOriginsHQ/LightNav-0) under its own model terms.
+
+`mujoco_demo/vln_mujoco/assets/` contains the MolmoSpaces ProcTHOR `val_2` scene and its referenced THOR assets by the Allen Institute for AI (Ai2), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: [allenai/molmospaces](https://github.com/allenai/molmospaces), revision `c89e1f5481af56fd25ef4efb76bdced9b726ec6a`. The exact asset list and hashes are in `mujoco_demo/vln_mujoco/assets/manifest.json`. The scene is used with the ceiling variant and environment joints frozen at runtime. `maps/scene_grid_full_no_test_obstacle.npz` was generated from that scene's geometry and is provided with the same scene attribution.
+
+MuJoCo, CasADi/Ipopt, PyTorch, Transformers and other Python dependencies are installed separately and are not vendored. The checkpoint and all excluded Habitat, EVT-Bench and robot deployment assets are subject to their own licenses.

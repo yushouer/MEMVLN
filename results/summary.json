@@ -1,0 +1,37 @@
+{
+  "log": "experiments/logs/baseline_20261201T135336_911168Z.jsonl",
+  "artifacts": "experiments/integration_mem_t1_20261201T135336Z",
+  "wall_s": 39.82,
+  "forced": null,
+  "end": {
+    "timestamp_ns": 1796133256351389076,
+    "event": "end",
+    "reason": "model_stop"
+  },
+  "events": {
+    "start": 1,
+    "control_step": 395,
+    "vln_result": 34,
+    "local_plan": 27,
+    "memv2_failure": 3,
+    "planner_reject": 3,
+    "memv2_prompt": 2,
+    "memv2_session_continued": 2,
+    "memv2_fresh_result": 2,
+    "stop_freshness": 7,
+    "stop_stale_reobserve": 6,
+    "end": 1
+  },
+  "planner_status": {
+    "original_safe": 5,
+    "astar_detour": 19,
+    "goal_outside_map": 2,
+    "goal_blocked": 1
+  },
+  "final_pose": {
+    "x": 7.582161755757645,
+    "y": 14.204314441798251,
+    "z": 0.033,
+    "yaw": 1.2122283114912853
+  }
+}
